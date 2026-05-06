@@ -23,13 +23,13 @@ const values = [
 ]
 
 export default function AboutPage() {
-  useEffect(() => { window.scrollTo(0, 0) }, [])
+  useEffect(() => { window.scrollTo(0, 0); document.title = 'Hair Lounge | Über uns' }, [])
 
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }}>
       <PageHero
         title="ÜBER UNS"
-        breadcrumb="Über uns"
+
         subtitle="Wir leben für unsere Kunst. Seit 2020 steht Hair Lounge für Style, Qualität und Leidenschaft."
       />
 

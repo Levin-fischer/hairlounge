@@ -17,14 +17,14 @@ const hours = [
 const dayNames = ['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag']
 
 export default function OpeningHoursPage() {
-  useEffect(() => { window.scrollTo(0, 0) }, [])
+  useEffect(() => { window.scrollTo(0, 0); document.title = 'Hair Lounge | Öffnungszeiten' }, [])
   const today = dayNames[new Date().getDay()]
 
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }}>
       <PageHero
         title="ÖFFNUNGSZEITEN"
-        breadcrumb="Öffnungszeiten"
+
         subtitle="Wir sind für dich da — hier findest du unsere aktuellen Öffnungszeiten."
       />
 

@@ -45,13 +45,13 @@ export default function GalleryPage() {
   const [active, setActive] = useState('Alle')
   const filtered = active === 'Alle' ? galleryItems : galleryItems.filter(i => i.category === active)
 
-  useEffect(() => { window.scrollTo(0, 0) }, [])
+  useEffect(() => { window.scrollTo(0, 0); document.title = 'Hair Lounge | Galerie' }, [])
 
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }}>
       <PageHero
         title="GALERIE"
-        breadcrumb="Galerie"
+
         subtitle="Jeder Schnitt ein Statement. Hier siehst du unsere Arbeit."
       />
 

@@ -7,13 +7,13 @@ import { ClockIcon, MapPinIcon, CalendarIcon } from '../components/Icons'
 
 export default function BookingPage() {
   const { state } = useLocation()
-  useEffect(() => { window.scrollTo(0, 0) }, [])
+  useEffect(() => { window.scrollTo(0, 0); document.title = 'Hair Lounge | Termin buchen' }, [])
 
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }}>
       <PageHero
         title="TERMIN BUCHEN"
-        breadcrumb="Buchung"
+
         subtitle="Online buchen — kein Anruf, keine Wartezeit."
       />
 

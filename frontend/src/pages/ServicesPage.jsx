@@ -61,6 +61,7 @@ export default function ServicesPage() {
 
   useEffect(() => {
     window.scrollTo(0, 0)
+    document.title = 'Hair Lounge | Services'
     axios.get('/api/services')
       .then(r => setServices(r.data))
       .catch(() => {})
@@ -71,7 +72,7 @@ export default function ServicesPage() {
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.4 }}>
       <PageHero
         title="SERVICES"
-        breadcrumb="Services"
+
         subtitle="Von klassischen Schnitten bis zu modernen Fades — für jeden Style das Richtige."
       />
 

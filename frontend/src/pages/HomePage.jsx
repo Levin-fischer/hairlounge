@@ -117,6 +117,8 @@ export default function HomePage() {
     () => sessionStorage.getItem('introSeen') === '1'
   )
 
+  useEffect(() => { document.title = 'Hair Lounge' }, [])
+
   const handleIntroDone = () => {
     sessionStorage.setItem('introSeen', '1')
     setIntroDone(true)

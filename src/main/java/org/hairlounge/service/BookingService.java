@@ -26,6 +26,7 @@ public class BookingService {
 
     private final BookingRepository bookingRepository;
     private final BarberServiceRepository serviceRepository;
+    private final EmailService emailService;
 
     private static final Map<DayOfWeek, LocalTime[]> OPENING_HOURS = Map.of(
             DayOfWeek.TUESDAY,   new LocalTime[]{LocalTime.of(9, 0), LocalTime.of(18, 0)},
@@ -104,6 +105,8 @@ public class BookingService {
                 .build();
 
         Booking saved = bookingRepository.save(booking);
+        emailService.sendBookingConfirmation(saved);
+        emailService.sendAdminNotification(saved);
         return toResponse(saved);
     }
 
