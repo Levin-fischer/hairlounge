@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\14282\\\\IdeaProjects\\\\hairlounge\" -Recurse -Force)",
+      "Bash(Select-Object -Property FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "PowerShell(.\\\\gradlew.bat bootRun 2>&1)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\14282\\\\IdeaProjects\\\\hairlounge\\\\src\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(npm *)",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\14282\\\\IdeaProjects\\\\hairlounge\\\\build\\\\libs\")",
+      "PowerShell(docker --version 2>&1)"
+    ]
+  }
+}

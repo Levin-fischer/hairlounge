@@ -1,0 +1,7 @@
+frontend/
+.gradle/
+build/
+.idea/
+.git/
+*.md
+gradlew.bat
