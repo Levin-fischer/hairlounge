@@ -3,6 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    image: levin54/hairlounge-backend:latest
     container_name: hairlounge-backend
     ports:
       - "8080:8080"
@@ -20,9 +21,10 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
+    image: levin54/hairlounge-frontend:latest
     container_name: hairlounge-frontend
     ports:
-      - "80:80"
+      - "3000:80"
     depends_on:
       backend:
         condition: service_healthy

@@ -9,7 +9,10 @@
       "PowerShell(Get-ChildItem \"C:\\\\Users\\\\14282\\\\IdeaProjects\\\\hairlounge\\\\src\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName)",
       "PowerShell(npm *)",
       "PowerShell(cmd /c \"dir C:\\\\Users\\\\14282\\\\IdeaProjects\\\\hairlounge\\\\build\\\\libs\")",
-      "PowerShell(docker --version 2>&1)"
+      "PowerShell(docker --version 2>&1)",
+      "PowerShell(docker info --format \"{{.RegistryConfig.IndexConfigs}}\" 2>&1; docker system info --format \"{{json .RegistryConfig}}\" 2>$null | python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(list\\(d.get\\('IndexConfigs',{}\\).keys\\(\\)\\)\\)\" 2>&1)",
+      "PowerShell(Get-Content *)",
+      "PowerShell($r = Invoke-WebRequest -Uri \"http://localhost:3000\" -UseBasicParsing; Write-Host \"Status: $\\($r.StatusCode\\)\")"
     ]
   }
 }
